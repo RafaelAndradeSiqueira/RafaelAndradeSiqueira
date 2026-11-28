@@ -16,7 +16,6 @@ Desenvolvo software profissionalmente desde **2022**, construindo APIs e sistema
 
 - 🎓 Bacharel em **Ciência da Computação**
 - 🤖 Pós-graduação em **Engenharia de IA Aplicada** — UniPDS *(em andamento)*
-- 🔭 Estudando **observabilidade** (Prometheus, Grafana, OpenTelemetry)
 - 🧠 Explorando **IA aplicada ao desenvolvimento**: RAG, redes neurais, Model Context Protocol (MCP) e Claude Code
 - 🤝 Aberto a novas conexões e oportunidades
 
