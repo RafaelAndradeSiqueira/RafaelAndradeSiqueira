@@ -21,7 +21,6 @@ Desenvolvo software profissionalmente desde **2022**. Comecei construindo APIs e
 - 🎓 Bacharel em **Ciência da Computação**, com TCC em visão computacional (CNNs para detectar rachaduras)
 - 🤖 Pós-graduação em **Engenharia de IA Aplicada** — UniPDS *(em andamento)*
 - 🧠 Construo **agentes com LangGraph**, **RAG**, **guardrails contra prompt injection** e integrações via **MCP**
-- ⚡ Uso **Claude Code** e MCP no meu fluxo de desenvolvimento
 - 🤝 Aberto a oportunidades em **Engenharia de IA** e desenvolvimento **full stack**
 
 ---
@@ -47,7 +46,6 @@ Desenvolvo software profissionalmente desde **2022**. Comecei construindo APIs e
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
   <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j"/>
   <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod"/>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
 </p>
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" alt="Machine Learning"/>
