@@ -5,11 +5,74 @@
 </p>
 
 <p align="center">
-  Agentes com LangGraph · RAG · Guardrails · MCP · Microsserviços
+  Agentes com LangGraph · AIOps · RAG · Guardrails · MCP · Microsserviços
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rafaelandradesiqueira"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>  <img src="https://komarev.com/ghpvc/?username=RafaelAndradeSiqueira&style=for-the-badge&color=blueviolet&label=Visitas" alt="Visitas"/>
+</p>
+
+---
+
+### 🚨 Projeto em destaque: AIOps Commander
+
+<p align="center">
+  <b>Um plantonista de IA que investiga o incidente, prova a causa e só corrige com o seu "ok".</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RafaelAndradeSiqueira/Aiops">
+    <img src="https://raw.githubusercontent.com/RafaelAndradeSiqueira/Aiops/main/docs/images/investigation-diagnosis.png" width="850" alt="AIOps Commander: diagnóstico conclusivo, hipóteses ranqueadas e o feed ao vivo dos agentes"/>
+  </a>
+  <br>
+  <sub>Deadlock diagnosticado com 3 evidências de 3 fontes independentes. À direita, cada ferramenta que os agentes chamaram, ao vivo.</sub>
+</p>
+
+<p align="center">
+  <a href="https://rafaeldeandradesiqueira.com.br/aiops/"><img src="https://img.shields.io/badge/Demo_ao_vivo-Abrir-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Demo ao vivo"/></a>
+  <a href="https://github.com/RafaelAndradeSiqueira/Aiops"><img src="https://img.shields.io/badge/Código-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código no GitHub"/></a>
+  <br>
+  <sub>Login de demonstração: <code>demo@aiops.local</code> / <code>demo1234</code></sub>
+</p>
+
+São 3h da manhã e o checkout começou a devolver erro 500. Em vez de o plantonista abrir seis abas (Grafana, Loki, GitHub, Sentry, banco, canal do time), o **AIOps Commander** coloca **quatro agentes especialistas** para investigar logs, métricas, deploys e banco **em paralelo**, entrega um diagnóstico em que **cada hipótese cita a evidência que a sustenta** e deixa o plano de correção pronto, **esperando aprovação humana**.
+
+- 🔎 **Diagnóstico com prova, não com palpite.** Cada hipótese cita IDs de evidência, checados de forma determinística. Referência inventada pelo modelo é descartada.
+- 🛑 **A IA não executa nada.** Os agentes só recebem ferramentas MCP de leitura. A correção roda em código, depois de uma aprovação presa ao hash SHA-256 do plano.
+- ✅ **Verifica antes de comemorar.** Depois de executar, mede a taxa de erro e o health check de novo antes de marcar o incidente como `RESOLVED`.
+- 🧠 **Memória de incidentes** com pgvector, **multi-tenant** com RBAC e **trilha de auditoria** completa.
+- 🧪 **Laboratório com 8 falhas reais** (deadlock, pool esgotado, deploy com regressão, CPU alta…) disparadas com um clique.
+- 📏 **Números honestos.** 64 testes (unitários, API, integração e E2E) e avaliação nos 8 cenários: 5/8 diagnósticos corretos com **0 falsos positivos**. Quando não tem certeza, ele não age.
+
+<details>
+<summary><b>Como funciona por dentro</b></summary>
+<br>
+
+```mermaid
+flowchart LR
+    A[Incidente] --> B[Supervisor]
+    B --> C1[Logs] & C2[Métricas] & C3[Deploys] & C4[Banco]
+    C1 & C2 & C3 & C4 --> D[Root Cause Analyst]
+    D --> E{Validação<br/>determinística}
+    E -- evidência insuficiente --> B
+    E -- diagnóstico --> F[Recovery Planner<br/>catálogo fechado]
+    F --> G[/Aprovação humana<br/>presa ao hash/]
+    G --> H[Executa e verifica]
+```
+
+</details>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LangGraph.js-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/MCP-7_servidores-6E56CF?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/>
+  <img src="https://img.shields.io/badge/BullMQ-DC382D?style=flat-square&logo=redis&logoColor=white" alt="BullMQ"/>
+  <img src="https://img.shields.io/badge/Postgres-pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="Postgres + pgvector"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"/>
+  <img src="https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Loki"/>
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/>
 </p>
 
 ---
@@ -20,6 +83,7 @@ Desenvolvo software profissionalmente desde **2022**. Comecei construindo APIs e
 
 - 🎓 Bacharel em **Ciência da Computação**, com TCC em visão computacional (CNNs para detectar rachaduras)
 - 🤖 Pós-graduação em **Engenharia de IA Aplicada** — UniPDS *(em andamento)*
+- 🚨 Meu foco atual é **AIOps**: agentes que investigam incidentes de produção com evidência e humano no circuito
 - 🧠 Construo **agentes com LangGraph**, **RAG**, **guardrails contra prompt injection** e integrações via **MCP**
 - 🤝 Aberto a oportunidades em **Engenharia de IA** e desenvolvimento **full stack**
 
@@ -28,9 +92,10 @@ Desenvolvo software profissionalmente desde **2022**. Comecei construindo APIs e
 ### 🧠 Como eu construo com IA
 
 - **O LLM interpreta, o código decide.** O modelo entende o pedido e escreve a resposta. A regra de negócio fica em código determinístico, então uma alucinação não vira consulta marcada nem reembolso errado.
+- **Humano no circuito para o que é irreversível.** O agente investiga e propõe; quem executa é código, depois de uma aprovação que deixa de valer se o plano mudar.
 - **Saída estruturada e validada.** Toda resposta do modelo passa por um schema Zod antes de entrar no estado do grafo.
-- **Segurança fora do prompt.** Guardrail com modelo classificador antes do agente, *fail-closed*, e banco em modo somente leitura.
-- **Engenharia de verdade em volta do modelo.** Prompts versionados como código, testes E2E com LLM real e tracing com LangSmith.
+- **Segurança fora do prompt.** Guardrail com modelo classificador antes do agente, *fail-closed*, dados externos tratados como não confiáveis e banco em modo somente leitura.
+- **Engenharia de verdade em volta do modelo.** Prompts versionados como código, testes E2E com LLM real, avaliação com cenários reproduzíveis e tracing com LangSmith.
 
 ---
 
@@ -45,6 +110,7 @@ Desenvolvo software profissionalmente desde **2022**. Comecei construindo APIs e
   <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=for-the-badge&logo=openrouter&logoColor=white" alt="OpenRouter"/>
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
   <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j"/>
+  <img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector"/>
   <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod"/>
 </p>
 
@@ -68,7 +134,7 @@ Desenvolvo software profissionalmente desde **2022**. Comecei construindo APIs e
 
 ---
 
-### 🚀 Projetos em destaque
+### 🚀 Outros projetos
 
 #### 🤖 Agentes & LLMs
 
@@ -99,5 +165,5 @@ Desenvolvo software profissionalmente desde **2022**. Comecei construindo APIs e
 ---
 
 <p align="center">
-  <i>“LLM para interpretar, código para decidir, testes para confiar.”</i>
+  <i>“LLM para interpretar, código para decidir, humano para aprovar, testes para confiar.”</i>
 </p>
