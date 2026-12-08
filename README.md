@@ -14,7 +14,66 @@
 
 ---
 
-### 🚨 Projeto em destaque: AIOps Commander
+### 🧑‍💻 Sobre mim
+
+Desenvolvo software profissionalmente desde **2022**. Comecei construindo APIs e microsserviços e hoje estou me tornando **engenheiro de IA**, levando para os sistemas com LLM a mesma disciplina que aprendi no back-end: arquitetura, testes, segurança e observabilidade.
+
+- 🎓 Bacharel em **Ciência da Computação**, com TCC em visão computacional (CNNs para detectar rachaduras)
+- 🤖 Pós-graduação em **Engenharia de IA Aplicada** — UniPDS *(em andamento)*
+- 🚨 Meu foco atual é **AIOps**: agentes que investigam incidentes de produção com evidência e humano no circuito
+- 🧠 Construo **agentes com LangGraph**, **RAG**, **guardrails contra prompt injection** e integrações via **MCP**
+- 🤝 Aberto a oportunidades em **Engenharia de IA** e desenvolvimento **full stack**
+
+---
+
+### 🧠 Como eu construo com IA
+
+- **O LLM interpreta, o código decide.** O modelo entende o pedido e escreve a resposta. A regra de negócio fica em código determinístico, então uma alucinação não vira consulta marcada nem reembolso errado.
+- **Humano no circuito para o que é irreversível.** O agente investiga e propõe; quem executa é código, depois de uma aprovação que deixa de valer se o plano mudar.
+- **Saída estruturada e validada.** Toda resposta do modelo passa por um schema Zod antes de entrar no estado do grafo.
+- **Segurança fora do prompt.** Guardrail com modelo classificador antes do agente, *fail-closed*, dados externos tratados como não confiáveis e banco em modo somente leitura.
+- **Engenharia de verdade em volta do modelo.** Prompts versionados como código, testes E2E com LLM real, avaliação com cenários reproduzíveis e tracing com LangSmith.
+
+---
+
+### 🛠️ Stack
+
+**IA & LLMs**
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
+  <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=for-the-badge&logo=openrouter&logoColor=white" alt="OpenRouter"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j"/>
+  <img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector"/>
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod"/>
+</p>
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" alt="Machine Learning"/>
+
+**Back-end**
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,ts,js" alt="Back-end"/>
+
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=react,vue,html,css,tailwind" alt="Front-end"/>
+
+**Bancos de dados & Mensageria**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,rabbitmq" alt="Bancos de dados"/>
+
+**Infra, Observabilidade & Ferramentas**
+
+<img src="https://skillicons.dev/icons?i=docker,aws,prometheus,grafana,git,github,gitlab" alt="Infra"/>
+
+---
+
+### 🚀 Projetos em destaque
+
+#### 🚨 AIOps Commander
 
 <p align="center">
   <b>Um plantonista de IA que investiga o incidente, prova a causa e só corrige com o seu "ok".</b>
@@ -74,67 +133,6 @@ flowchart LR
   <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry"/>
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/>
 </p>
-
----
-
-### 🧑‍💻 Sobre mim
-
-Desenvolvo software profissionalmente desde **2022**. Comecei construindo APIs e microsserviços e hoje estou me tornando **engenheiro de IA**, levando para os sistemas com LLM a mesma disciplina que aprendi no back-end: arquitetura, testes, segurança e observabilidade.
-
-- 🎓 Bacharel em **Ciência da Computação**, com TCC em visão computacional (CNNs para detectar rachaduras)
-- 🤖 Pós-graduação em **Engenharia de IA Aplicada** — UniPDS *(em andamento)*
-- 🚨 Meu foco atual é **AIOps**: agentes que investigam incidentes de produção com evidência e humano no circuito
-- 🧠 Construo **agentes com LangGraph**, **RAG**, **guardrails contra prompt injection** e integrações via **MCP**
-- 🤝 Aberto a oportunidades em **Engenharia de IA** e desenvolvimento **full stack**
-
----
-
-### 🧠 Como eu construo com IA
-
-- **O LLM interpreta, o código decide.** O modelo entende o pedido e escreve a resposta. A regra de negócio fica em código determinístico, então uma alucinação não vira consulta marcada nem reembolso errado.
-- **Humano no circuito para o que é irreversível.** O agente investiga e propõe; quem executa é código, depois de uma aprovação que deixa de valer se o plano mudar.
-- **Saída estruturada e validada.** Toda resposta do modelo passa por um schema Zod antes de entrar no estado do grafo.
-- **Segurança fora do prompt.** Guardrail com modelo classificador antes do agente, *fail-closed*, dados externos tratados como não confiáveis e banco em modo somente leitura.
-- **Engenharia de verdade em volta do modelo.** Prompts versionados como código, testes E2E com LLM real, avaliação com cenários reproduzíveis e tracing com LangSmith.
-
----
-
-### 🛠️ Stack
-
-**IA & LLMs**
-
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
-  <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=for-the-badge&logo=openrouter&logoColor=white" alt="OpenRouter"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j"/>
-  <img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector"/>
-  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod"/>
-</p>
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" alt="Machine Learning"/>
-
-**Back-end**
-
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,ts,js" alt="Back-end"/>
-
-**Front-end**
-
-<img src="https://skillicons.dev/icons?i=react,vue,html,css,tailwind" alt="Front-end"/>
-
-**Bancos de dados & Mensageria**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,rabbitmq" alt="Bancos de dados"/>
-
-**Infra, Observabilidade & Ferramentas**
-
-<img src="https://skillicons.dev/icons?i=docker,aws,prometheus,grafana,git,github,gitlab" alt="Infra"/>
-
----
-
-### 🚀 Outros projetos
 
 #### 🤖 Agentes & LLMs
 
