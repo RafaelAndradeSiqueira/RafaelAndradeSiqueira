@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rafaelandradesiqueira"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>  <img src="https://komarev.com/ghpvc/?username=RafaelAndradeSiqueira&style=for-the-badge&color=blueviolet&label=Visitas" alt="Visitas"/>
+  <a href="https://www.linkedin.com/in/rafaelandradesiqueira"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://rafaeldeandradesiqueira.com.br"><img src="https://img.shields.io/badge/Portfólio-rafaeldeandradesiqueira.com.br-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/></a>
 </p>
 
 ---
@@ -141,9 +142,18 @@ flowchart LR
 | [**Sales Analytics Reporter**](https://github.com/RafaelAndradeSiqueira/sales-analytics-reporter) | Agente que responde perguntas sobre vendas em português gerando consultas Cypher no Neo4j, com um guard que barra perguntas fora de escopo | TypeScript · LangGraph · Neo4j |
 | [**Prompt Injection x GuardRail**](https://github.com/RafaelAndradeSiqueira/Prompt-injection-x-GuardRail) | Agente com ferramentas MCP que cai em prompt injection e passa a ser protegido por um modelo classificador de segurança | TypeScript · LangGraph · MCP |
 | [**Agente de Agendamento Médico**](https://github.com/RafaelAndradeSiqueira/Medical-Appointment---Ia-engineering) | Agente que entende o paciente em linguagem natural e agenda ou cancela consultas | TypeScript · LangGraph · Fastify |
-| [**Chat Bot c/ LangChain**](https://github.com/RafaelAndradeSiqueira/Chat-Bot-c-LangChain) | Grafo em LangGraph que converte texto em binário e vice-versa, sem usar LLM | TypeScript · LangGraph |
+| [**Cheiro Agradável**](https://github.com/RafaelAndradeSiqueira/Cheiro-Agradavel-Recomendador-de-Perfumes) | Recomendador de perfumes por similaridade com ranking híbrido; a LLM só explica o resultado, com barreira anti-alucinação | TypeScript · pgvector · OpenRouter |
 | [**Reembolso de Viagens**](https://github.com/RafaelAndradeSiqueira/Reembolso-de-Viagens) | Sistema em produção que calcula o reembolso de viagens do mês com IA e confere a conta no backend · [abrir](https://reembolso-viagens.vercel.app) | Laravel · Vue · OpenRouter |
 | [**First-Rag — A Arte da Guerra**](https://github.com/RafaelAndradeSiqueira/First-Rag---A-Arte-da-Guerra) | RAG (Retrieval-Augmented Generation) que responde perguntas sobre o livro *A Arte da Guerra* | TypeScript · LangChain · Neo4j |
+| [**Chat Bot c/ LangChain**](https://github.com/RafaelAndradeSiqueira/Chat-Bot-c-LangChain) | Estudo de LangGraph sem LLM: um grafo que converte texto em binário e vice-versa | TypeScript · LangGraph |
+
+#### 🔌 MCP (Model Context Protocol)
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [**MCP em APIs legadas**](https://github.com/RafaelAndradeSiqueira/mcp-legacy-api-reference) | Projeto referência: uma API REST legada vira ferramenta de agente de IA via MCP, sem alterar uma linha do legado. Testes E2E e CI | TypeScript · MCP SDK · Fastify · MongoDB |
+| [**Multiple MCP Tools**](https://github.com/RafaelAndradeSiqueira/Multiple-MCP-Tools) | Mande um CSV e uma pergunta: o agente importa no MongoDB, consulta e escreve o relatório com números que vêm do banco | TypeScript · MCP · MongoDB |
+| [**MCP Encrypter**](https://github.com/RafaelAndradeSiqueira/Server-MCP-Encrypter) | Servidor MCP pequeno e testado de ponta a ponta para aprender tools, resources e prompts | TypeScript · MCP SDK |
 
 #### 👁️ Machine Learning & Visão Computacional
 
@@ -157,7 +167,7 @@ flowchart LR
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [**MicroServices NestJS**](https://github.com/RafaelAndradeSiqueira/MicroServices-NestJs) | Arquitetura de microsserviços com NestJS | TypeScript · NestJS |
+| [**MicroServices NestJS**](https://github.com/RafaelAndradeSiqueira/MicroServices-NestJs) | Dois microsserviços NestJS conversando por RabbitMQ, com logs estruturados, métricas e tracing distribuído | TypeScript · NestJS · RabbitMQ |
 | [**Recados NestJS + React**](https://github.com/RafaelAndradeSiqueira/Recados-Nestjs-React) | Aplicação full stack de gerenciamento de recados | NestJS · React |
 
 ---
